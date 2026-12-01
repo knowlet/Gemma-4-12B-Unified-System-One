@@ -11,6 +11,12 @@ This project extends [system-one-open](https://github.com/mithalouni/system-one-
 The original E2B experiments and demos remain available; their historical results
 are not measurements of this Unified model. See [upstream notes](docs/upstream.md).
 
+## Decision-model results (December 1, 2026)
+
+C52 and C59 each completed the familiar Jev hotel task in all three attempts.
+Both completed zero of the three changed-city tasks. C52 is the recommended
+baseline for future comparisons. [Results and 90 browser trials](docs/validation/2026-12-01/README.md)
+
 ## Public JevBench screening — October 8, 2026
 
 The [October 10 research prerelease](https://github.com/knowlet/Gemma-4-12B-Unified-System-One/releases/tag/research-2026-10-10-jevbench)

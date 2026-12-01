@@ -1,0 +1,376 @@
+{
+  "report_date": "2026-12-01",
+  "cycles": [
+    47,
+    51,
+    52,
+    57,
+    58,
+    59
+  ],
+  "reference_cycle": 52,
+  "upstream_browser": {
+    "repository": "https://github.com/browser-use/jev-ultrafast",
+    "revision": "1231850a0bf1a0c0341fe408ef1668dbbfdfac46"
+  },
+  "browser_scope": "Previously exposed local hotel-catalogue diagnostics. Three independent sessions on the same upstream goal; one per changed-city goal per arm.",
+  "browser_cases": {
+    "development-000-upstream-travel": {
+      "expected_final_page": {
+        "query": "Lisbon",
+        "searched": true,
+        "category": "Design",
+        "free": true,
+        "name": "Casa Flora",
+        "hash": "#casa-flora"
+      },
+      "goal_sha256": "62e94cb876be4969ff362492969d6368495d1c50d17811f32136a1bf49f135f3",
+      "fixture_html_sha256": "e48e7d7b6225b215060692e0a28c3d0b59e465e4b94c1bc510d5f37ff0b8bfbe"
+    },
+    "paired-catalogue-06": {
+      "expected_final_page": {
+        "query": "Valmiera",
+        "searched": true,
+        "category": "Design",
+        "free": true,
+        "name": "Ochre Belvedere",
+        "hash": "#ochre-belvedere"
+      },
+      "goal_sha256": "a79cf964fdf88688571de444ae25e6759d8d04a0addc67784b45eb818caa493c",
+      "fixture_html_sha256": "044b191fe49b6fb0440c6d75084f25e7a8298a246486d8043dfcbd0e93c5fa50"
+    },
+    "paired-catalogue-07": {
+      "expected_final_page": {
+        "query": "Mouscron",
+        "searched": true,
+        "category": "Coastal",
+        "free": false,
+        "name": "Tin Galleon",
+        "hash": "#tin-galleon"
+      },
+      "goal_sha256": "2bc215adad37ab88813e03110c96122a2fc7bb51bd299dec7bbd2053ba0042f7",
+      "fixture_html_sha256": "b5d9bc698c83593f0fcefc75e691a2e60d6b715e4cdc1d9e378d8c5856dc06ff"
+    },
+    "paired-catalogue-08": {
+      "expected_final_page": {
+        "query": "Krems",
+        "searched": true,
+        "category": "Nature",
+        "free": true,
+        "name": "Linden Folio",
+        "hash": "#linden-folio"
+      },
+      "goal_sha256": "19fe5cd0b01cace6ba0233852e202051194e3b952a3e2bb9e3c39156b920646e",
+      "fixture_html_sha256": "054be44396a97d08c283dffa0b86cbb690328d604ffbad43c49ff8f07b70b395"
+    }
+  },
+  "browser_sessions_csv": "browser-runs.csv",
+  "audited_sessions": 90,
+  "cycle_results": {
+    "47": {
+      "native_development": {
+        "passed": 39,
+        "total": 58,
+        "failed_checks": [
+          "fresh/native/original/score/correct",
+          "fresh/multitext/choice/correct",
+          "fresh/multitext/choice/brier",
+          "fresh/multitext/noul/brier",
+          "fresh/media/image/correct",
+          "fresh/media/image/brier",
+          "fresh/media/audio/correct",
+          "fresh/media/audio/brier",
+          "legacy/native/additional/score/correct",
+          "legacy/multitext/noul/correct",
+          "legacy/multitext/noul/brier",
+          "legacy/multitext/choice/brier",
+          "legacy/multitext/score/correct",
+          "legacy/multitext/score/brier",
+          "legacy/multitext/score/score_mae",
+          "legacy/media/image/correct",
+          "legacy/media/image/brier",
+          "legacy/media/audio/correct",
+          "legacy/media/audio/brier"
+        ],
+        "audit_sha256": "292198f03e73263abc5c3bacac56c5e8e170045d2a4a66a252ac66836f413eae"
+      },
+      "known_task": {
+        "attempts_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "candidate": 3
+        }
+      },
+      "changed_city_tasks": {
+        "cases_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "expert": 0,
+          "candidate": 0
+        }
+      },
+      "browser_technical_failures": 0,
+      "hotel_audit_sha256": "e7f4577935f6cbadc04c1867d880e2bdfa7b9e2161594b52aaac6e231f1a3750",
+      "product_accepted": false
+    },
+    "51": {
+      "native_development": {
+        "passed": 58,
+        "total": 58,
+        "failed_checks": [],
+        "audit_sha256": "b88e5b297f21ff140e86f0f10df713d818e689cc442000ab2c25f2df04d22c7e"
+      },
+      "known_task": {
+        "attempts_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "candidate": 0
+        }
+      },
+      "changed_city_tasks": {
+        "cases_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "expert": 0,
+          "candidate": 0
+        }
+      },
+      "browser_technical_failures": 0,
+      "hotel_audit_sha256": "4ab0ca098db8929d40eed150d43065009bbbeb6b33c410e22a2c84990c39c784",
+      "product_accepted": false
+    },
+    "52": {
+      "native_development": {
+        "passed": 53,
+        "total": 58,
+        "failed_checks": [
+          "fresh/media/image/correct",
+          "legacy/native/additional/score/correct",
+          "legacy/multitext/score/correct",
+          "legacy/multitext/score/brier",
+          "legacy/media/audio/correct"
+        ],
+        "audit_sha256": "bc8571a82bff998867798c0d95e429987839394c3022ef89a84916229c354c9c"
+      },
+      "known_task": {
+        "attempts_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "candidate": 3
+        }
+      },
+      "changed_city_tasks": {
+        "cases_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "expert": 0,
+          "candidate": 0
+        }
+      },
+      "browser_technical_failures": 0,
+      "hotel_audit_sha256": "7f7d1d69fa53bcdf8897ad39e77c46dae041c6e8b5ba8ae643aae7b69283217b",
+      "product_accepted": false
+    },
+    "57": {
+      "native_development": {
+        "passed": 54,
+        "total": 58,
+        "failed_checks": [
+          "fresh/native/original/choice/correct",
+          "fresh/multitext/choice/correct",
+          "legacy/native/additional/score/correct",
+          "legacy/media/audio/correct"
+        ],
+        "audit_sha256": "ccf3188f2bbeba4abd43b774486767d58759581e8fccec7d9b7f2c559d098415"
+      },
+      "known_task": {
+        "attempts_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "candidate": 0
+        }
+      },
+      "changed_city_tasks": {
+        "cases_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "expert": 0,
+          "candidate": 0
+        }
+      },
+      "browser_technical_failures": 0,
+      "hotel_audit_sha256": "109fe050151740a3b461d5152203467c11ee5dc6cb7f04353d4c4a230a529087",
+      "product_accepted": false
+    },
+    "58": {
+      "native_development": {
+        "passed": 53,
+        "total": 58,
+        "failed_checks": [
+          "fresh/native/original/choice/correct",
+          "fresh/native/additional/noul/correct",
+          "legacy/native/original/noul/correct",
+          "legacy/native/additional/noul/correct",
+          "legacy/native/additional/score/correct"
+        ],
+        "audit_sha256": "d468d28e9eef01aa231d6f47cc470c2ac5c5a135d4eac7639111b04bc166dee9"
+      },
+      "known_task": {
+        "attempts_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "candidate": 0
+        }
+      },
+      "changed_city_tasks": {
+        "cases_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "expert": 0,
+          "candidate": 0
+        }
+      },
+      "browser_technical_failures": 0,
+      "hotel_audit_sha256": "903332695ffc85cd912c3bfc1c99ab0b70cca42d7e4385067a168ed63a121d05",
+      "product_accepted": false
+    },
+    "59": {
+      "native_development": null,
+      "known_task": {
+        "attempts_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "candidate": 3
+        }
+      },
+      "changed_city_tasks": {
+        "cases_per_arm": 3,
+        "successes": {
+          "source": 0,
+          "expert": 0,
+          "candidate": 0
+        }
+      },
+      "browser_technical_failures": 0,
+      "hotel_audit_sha256": "083d091af6957f670e7b74fca43849a435b2d1e3fa965ee614007640578202a9",
+      "product_accepted": false
+    }
+  },
+  "decision_evidence": {
+    "c51_previously_exposed_formal_regression": {
+      "passed": 26,
+      "total": 29,
+      "candidate_accepted": false,
+      "sealed_test_status": "new inputs remain unopened; measured previous 384 as regression only",
+      "audit_sha256": "700f87fd1ece08580f8606a09e3fc6415d474fd535d066e43dda0f4c347cc741"
+    },
+    "c52_original_format_development_subset": {
+      "choice": {
+        "source_correct": 25,
+        "c52_correct": 25,
+        "items": 32
+      },
+      "noul": {
+        "source_correct": 18,
+        "c52_correct": 24,
+        "items": 32
+      },
+      "score": {
+        "source_correct": 22,
+        "c52_correct": 22,
+        "items": 32
+      }
+    },
+    "nonhotel_native_decisions": {
+      "c52": {
+        "requests": 48,
+        "choice_correct": 43,
+        "noul_correct": 37,
+        "score_correct": 22,
+        "all_three_correct": 17
+      },
+      "c58": {
+        "requests": 48,
+        "choice_correct": 35,
+        "noul_correct": 35,
+        "score_correct": 30,
+        "all_three_correct": 15
+      },
+      "audit_sha256": "12808146ee0855a78850a68c2f3a7e590ea7f56ad9d9d15756ff850b5106cc27"
+    },
+    "c59_reload": {
+      "full_model_forwards_including_controls": 112,
+      "candidate_outputs_identical_on_reload": 24,
+      "candidate_outputs_tested": 24,
+      "audit_sha256": "0b0381231b6914b851d348b971d2a29eb40f69f4790377a660eb7e1ea7cc1d63"
+    },
+    "c59_compact_replay_on_fit_data": {
+      "training_screen_passed": false,
+      "joint_action_and_six_answers_in_all_four_orders": {
+        "overall": {
+          "states": 304,
+          "c52_correct": 0,
+          "c59_correct": 23
+        },
+        "detail_complete": {
+          "states": 70,
+          "c52_correct": 0,
+          "c59_correct": 23
+        },
+        "detail_missing": {
+          "states": 66,
+          "c52_correct": 0,
+          "c59_correct": 0
+        },
+        "listing": {
+          "states": 168,
+          "c52_correct": 0,
+          "c59_correct": 0
+        }
+      },
+      "audit_sha256": "1a5de8da61850e539dd6b1c12e41d67e79286667638dfbd770d4e5e74699d04b"
+    }
+  },
+  "checkpoint_identifiers": {
+    "C52": {
+      "manifest_sha256": "9903093bebf1374fa4ba24bc4b9650eae039a9815e7a8157349ca53e1a832009",
+      "original_sha256": "11144621122123135eb79c9cfd0466a2c51f230109124aefe401cdbec8c71a53",
+      "matrices": [
+        {
+          "name": "model.language_model.layers.47.mlp.gate_proj.weight",
+          "file_sha256": "8212083c38d6323c13554ed7b44252fc0b757f26970e05bf1a641974ba9399c6"
+        },
+        {
+          "name": "model.language_model.layers.47.mlp.up_proj.weight",
+          "file_sha256": "248b174b740eca56086d445b63c022ef96528b4788c590ab785a199a81f4f730"
+        },
+        {
+          "name": "model.language_model.layers.47.mlp.down_proj.weight",
+          "file_sha256": "87768599361fa230879a9c927ec5c03824c2afffd0616f348b71837a089a61ce"
+        }
+      ]
+    },
+    "C59": {
+      "manifest_sha256": "bfcd7fc0839c6e1201812e29968f36cdb0c2d4ef8ffec1905781d2c42704449c",
+      "original_sha256": "11144621122123135eb79c9cfd0466a2c51f230109124aefe401cdbec8c71a53",
+      "matrices": [
+        {
+          "name": "model.language_model.layers.47.mlp.gate_proj.weight",
+          "file_sha256": "8212083c38d6323c13554ed7b44252fc0b757f26970e05bf1a641974ba9399c6"
+        },
+        {
+          "name": "model.language_model.layers.47.mlp.up_proj.weight",
+          "file_sha256": "248b174b740eca56086d445b63c022ef96528b4788c590ab785a199a81f4f730"
+        },
+        {
+          "name": "model.language_model.layers.47.mlp.down_proj.weight",
+          "file_sha256": "87768599361fa230879a9c927ec5c03824c2afffd0616f348b71837a089a61ce"
+        },
+        {
+          "name": "model.language_model.layers.47.self_attn.o_proj.weight",
+          "file_sha256": "3b60041a19bfd1f6e82f9bf85881645dd489ad6dfb78488fe834d4100ebb91a2"
+        }
+      ]
+    }
+  }
+}
